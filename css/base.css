@@ -151,6 +151,9 @@ body {
 .col-5{
     width: calc((100% - 24px * 11) / 12 * 5 + 24px * 4);
 }
+.d-none{
+    display: none;
+}
 .d-flex{
     display: flex;
 }
