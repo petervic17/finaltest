@@ -1,0 +1,280 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+input, textarea, button {
+  line-height: inherit;
+}
+/*設定設計稿色票變數*/
+:root {
+    /*Primary Colors*/
+    --color-primary-50: #fdf7f1;
+    --color-primary-100: #fde6cf;
+    --color-primary-500: #F5B87B;
+    --color-primary-900: #24140b;
+    /*Neutral Colors*/
+    --color-neutral-0: #ffffff;
+    --color-neutral-500: #737373;
+    --color-neutral-700: #404040;
+    --color-neutral-900: #1E1E1E;
+    /*Dark Colors*/
+    --color-dark-40a: rgba(0,0,0,0.4);
+    --color-dark-60a:  rgba(0,0,0,0.6);
+    /* 以 -- 開頭的屬性為 CSS 自定義屬性（變數）的定義方式 */
+    /*用ver(--color-primary-50)來帶入變數*/
+}
+.fff{
+    color: var(--color-neutral-0);
+}
+img{
+    vertical-align: middle;
+/*也可以使用display: block;*/
+    max-width: 100%;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+body {
+  font-family: "Noto Sans", sans-serif; /* sans-serif 為備用字體（fallback） */
+  line-height: 1.5;
+  letter-spacing: 0.02em; /*字距2%*/
+}
+.display-1{
+    font-size: 300px;
+    font-weight: 700;
+}
+.display-2{
+    font-size: 160px;
+    font-weight: 700;
+}
+.heading-xxxl{
+    font-size: 80px;
+    font-weight: 700;
+}
+.heading-xxl{
+    font-size: 48px;
+    font-weight: 700;
+}
+.heading-xl{
+    font-size: 40px;
+    font-weight: 700;
+}
+.heading-l{
+    font-size: 32px;
+    font-weight: 700;
+}
+.heading-md{
+    font-size: 28px;
+    font-weight: 700;
+}
+.heading-sm{
+    font-size: 24px;
+    font-weight: 700;
+}
+.heading-xs{
+    font-size: 20px;
+    font-weight: 700;
+}
+.heading-xxs{
+    font-size: 18px;
+    font-weight: 700;
+}
+.heading-xxxs{
+    font-size: 16px;
+    font-weight: 700;
+}
+.heading-xxxxs{
+    font-size: 14px;
+    font-weight: 700;
+}
+.label-md{
+    font-size: 16px;
+    font-weight: 500;
+}
+.label-sm{
+    font-size: 14px;
+    font-weight: 500;
+}
+.label-xs{
+    font-size: 13px;
+    font-weight: 500;
+}
+.paragraph-md{
+    font-size: 16px;
+    font-weight: 500;
+}
+.paragraph-sm{
+    font-size: 14px;
+    font-weight: 500;
+}
+.paragraph-xs{
+    font-size: 13px;
+    font-weight: 500;
+}
+/*icom*/
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+.container {
+  max-width: 1328px;
+  padding: 0px 16px;
+  margin: auto;
+}
+/* 格線系統設定 */
+/* 網格欄寬計算公式：(容器寬度 - 所有 gutter) / 總欄數 * 佔用欄數 + 欄內 gutter */
+/* gutter 總寬 = 24px * 11（12欄之間共 11 個間距） */
+
+.col-2 {/*選單欄位站2欄+1個間距*/
+  width: calc((100% - 24px * 11) / 12 * 2 + 24px * 1);
+}
+
+.col-10 {/*內容站10欄+9個間距*/
+  width: calc((100% - 24px * 11) / 12 * 10 + 24px * 9);
+}
+
+.col-8{
+    width: calc((100% - 24px * 11) / 12 * 8 + 24px * 7);
+}
+
+.col-4{
+    width: calc((100% - 24px * 11) / 12 * 4 + 24px * 3);
+}
+.col-7{
+    width: calc((100% - 24px * 11) / 12 * 7 + 24px * 6);
+}
+.col-5{
+    width: calc((100% - 24px * 11) / 12 * 5 + 24px * 4);
+}
+.d-flex{
+    display: flex;
+}
+.d-block{
+    display: block;
+}
+.flex-column{
+    flex-direction: column;
+}
+.justify-content-center{
+    justify-content: center;
+}
+.justify-content-end{
+    justify-content: end;
+}
+.align-items-center{
+    align-items: center;
+}
+.gap-12{
+    gap: 12px;
+}
+.gap-16{
+    gap: 16px;
+}
+.gap-24{
+    gap: 24px;
+}
+.pb-4{
+    padding-bottom: 4px;
+}
+.pr-16{
+    padding-right: 16px;
+}
+.pb-24{
+    padding-bottom: 24px;
+}
+.pt-24{
+    padding-top: 24px;
+}
+.pt-68{
+    padding-top: 68px;
+}
+.m-0auto{
+    margin: 0 auto;
+}
+.ml-auto{
+    margin-left: auto;
+}
+.mr-4{
+    margin-right: 4px;
+}
+.mr-24{
+    margin-right: 24px;
+}
+.ml-24{
+    margin-left: 24px;
+}
+.text-20{
+    font-size: 20px;
+}
+.p4-12{
+    padding: 4px 12px;
+}
+.p8-15{
+    padding: 8px 15px;
+}
+.p12-24{
+     padding: 12px 24px;
+}
+.p16{
+     padding: 16px;
+}
+.p20-32{
+    padding: 20px 32px;
+}
+.p100-15{
+    padding: 100px 15px;
+}
+.abs{
+    position: absolute;
+}
+.rel{
+    position: relative;
+}
+.z10{
+    z-index: 10;
+}
+.w1{
+    width: 100%;
+}
+.mw1328{
+    max-width: 1328px;
+}
+.mw666{
+    max-width: 666px;
+}
+.bgc-transparent{
+    background-color: transparent;
+}
+.border-none {
+  border: none;
+}
+.outline-none {
+  outline: none;
+}
+.border-radius-40{
+    border-radius: 40px;
+}
+.border-radius-99{
+    border-radius: 99px;
+}
+.border-1-solid-fff{
+    border: 1px solid #fff;
+}
+.f1{
+    flex: 1;
+}
+.resize-none{
+    resize: none;
+}
+.hw16{
+    height: 16px;
+    width: 16px;
+}
+.h136{
+    height: 136px;
+}

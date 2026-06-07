@@ -1,0 +1,121 @@
+.tab-item{
+    text-align: center;
+    color: var(--color-neutral-700);
+}
+.tab-item.active,
+.tab-item:hover{
+    background-color: var(--color-primary-900);
+    color: var(--color-neutral-0);
+}
+.tab-link{
+    display: block;
+    padding: 12px;
+}
+.spot{
+    margin: 0px 8px;
+}
+.card{
+    flex-direction: column;
+}
+.card-img{
+    flex-shrink: 0;
+}
+.card-content{
+    color: var(--color-neutral-700);
+    flex-direction: column;
+    justify-content: center;
+    /*flex:1;*/
+}
+.header{
+    max-width: 1328px;
+    padding: 12px 16px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.title{
+    
+    color: var(--color-neutral-900);
+}
+.navbar{
+    color: var(--color-neutral-700);
+}
+.blog-img{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_banner.png?raw=true);
+    width: 100%;
+    height: 380px;
+    color: var(--color-dark-40a);
+}
+.blog-color{
+    color: #fdf7f133;
+}
+.b-45{
+    bottom: -45%;
+}
+.page{
+    max-width: 1328px;
+    padding: 82px 16px;
+    margin: auto;
+    color: var(--color-neutral-700);
+    text-align: center;
+}
+.page-item{
+    display: inline-flex;    /* 轉為 flex 佈局，且保持行內排列 */
+    justify-content: center; /* 水平置中 */
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    line-height: 1;
+}
+.page-item.active,
+.page-item:hover{
+    background-color: var(--color-neutral-700);
+    color: var(--color-neutral-0);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.subscription{
+    width: 100%;
+    height: 440px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url(https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/subscription_bg.png?raw=true);
+}
+.subscription-content{
+    color: var(--color-neutral-0);
+}
+.sub-form{
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 99px;
+    padding: 8px 8px;
+}
+.form-input{
+    color: var(--color-neutral-0);
+    background-color: transparent;
+    border: none;
+    outline: none;
+    flex: 1;
+}
+.form-button{
+    border-radius: 99px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+.contact-bg {
+    background-color: var(--color-primary-900);
+    padding: 80px 16px;
+}
+.content {
+    color: var(--color-neutral-0);
+}
+.icom{
+    height: 48px;
+    width: 48px;
+    border: 1px solid #fff;
+    border-radius: 99px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
